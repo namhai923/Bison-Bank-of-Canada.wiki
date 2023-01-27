@@ -9,6 +9,9 @@ During the meeting, we discuss the direction of the project that we want to do. 
 
 Further confirm the detailed direction for our banking app system and come up with a summary and vision statement. Created 3 functional core features with 1 non-functional core feature. Created architectural diagram and decided we should either use MERN tech stack or MEAN tech stack. Started to break down some of the core features into user stories. Added labels and issues in GitHub for our features.
 
+## Meeting 3, Jan 26, 2.5 hours
+Create user story as issue on GitHub, discuss team name and change project name. Discuss tech stack and PR policy. Further discuss branching strategy and make architectural changes.
+
 
 
 
