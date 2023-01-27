@@ -62,3 +62,16 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 * Added rules, polices to branches.
 * Decided branching strategy that we will use.
 
+## Meeting 4, Jan 27 at 2:00 PM (Meeting with TA)
+
+### Length of Meeting:
+* 0.5 hour
+
+### Attendance:
+* 3 group members were present.
+
+### Agenda:
+* Discuss the project idea and tech stack with TA
+
+### Outcome:
+* TA gives recommendations for resources: https://nestjs.com/, https://ant.design/components/calendar, https://rsuitejs.com/
