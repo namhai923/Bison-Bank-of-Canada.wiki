@@ -16,10 +16,10 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 * Create some ideas for what feature/user story we want to add to our project.
 
 ### Outcome:
-* Decided ot build a project related to a banking webpage application that can help users keep track of their expenses.
+* Decided to build a project related to a banking webpage application that can help users keep track of their expenses.
 * Named the project "Bank of Bison".
 * Decided the tech stack we will use for the project will be React/Angular (Front-end) + Node.js, ExpressJS (Back-end) + MongoDB (Database).
-* Created a Github repo.
+* Created a GitHub repo.
 
 ## Meeting 2, Jan 24 at 4:00 PM
 
@@ -56,11 +56,11 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 * Discuss and make architectural changes.
 
 ### Outcome:
-* Team name is "BBC News".
+* Team's name is "BBC News".
 * Changed project name to "Bison Bank of Canada".
 * Created user stories as issues on GitHub.
-* Added rules, polices to branches.
-* Decided branching strategy that we will use.
+* Added rules, and policies to branches.
+* Decided on the branching strategy that we will use.
 
 ## Meeting 4, Jan 27 at 2:00 PM (Meeting with TA)
 
@@ -75,3 +75,17 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 
 ### Outcome:
 * TA gives recommendations for resources: https://nestjs.com/, https://ant.design/components/calendar, https://rsuitejs.com/
+
+## Meeting 5, Jan 29 at 7:00 PM
+
+### Length of Meeting:
+* 2.5 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Create presentation slides through a virtual meeting.
+
+### Outcome:
+* Presentation slides.
