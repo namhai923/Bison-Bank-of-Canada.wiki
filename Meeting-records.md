@@ -86,6 +86,7 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 
 ### Agenda:
 * Create presentation slides through a virtual meeting.
+* Assign part to present to each member.
 
 ### Outcome:
 * Presentation slides.
