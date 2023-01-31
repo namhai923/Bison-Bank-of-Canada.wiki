@@ -104,3 +104,19 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 
 ### Outcome:
 * Everyone feels more confident with the presentation.
+
+## Meeting 7, Jan 31 at 4:00 PM
+
+### Length of Meeting:
+* 1 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Decide the priority of core features.
+* Decide the data model.
+
+### Outcome:
+* Decide that users's expenses filtering feature should be completed in Sprint 2.
+* Came up with data model for the feature.
