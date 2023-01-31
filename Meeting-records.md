@@ -90,3 +90,17 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 
 ### Outcome:
 * Presentation slides.
+
+## Meeting 6, Jan 31 at 10:00 AM
+
+### Length of Meeting:
+* 1 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Presentation rehearsal.
+
+### Outcome:
+* Everyone feels more confident with the presentation.
