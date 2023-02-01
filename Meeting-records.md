@@ -108,7 +108,7 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ## Meeting 7, Jan 31 at 4:00 PM
 
 ### Length of Meeting:
-* 1 hour
+* 2.5 hour
 
 ### Attendance:
 * All group members were present.
@@ -116,7 +116,9 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ### Agenda:
 * Decide the priority of core features.
 * Decide the data model.
+* Decide the low-fidelity design of the interface.
 
 ### Outcome:
-* Decide that users's expenses filtering feature should be completed in Sprint 2.
-* Came up with data model for the feature.
+* Decide that users' expenses filtering feature should be completed in Sprint 2.
+* Data model for the feature.
+* Low-fidelity design of the interface.
