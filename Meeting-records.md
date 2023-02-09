@@ -122,3 +122,22 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 * Decide that users' expenses filtering feature should be completed in Sprint 2.
 * Data model for the feature.
 * Low-fidelity design of the interface.
+
+
+## Meeting 8, Feb 07 at 4:00 PM
+
+### Length of Meeting:
+* 3 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Design the UI interface together
+* Design backend and work with database together
+* Code together
+* Talk about CI pipeline
+* Talk about testing plan
+
+### Outcome:
+* Finish some parts of the feature for this sprint
