@@ -141,3 +141,39 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 
 ### Outcome:
 * Finish some parts of the feature for this sprint
+
+## Meeting 8, Feb 14 at 4:00 PM
+
+### Length of Meeting:
+* 3 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Work on frontend UI
+* Work on backend Server
+* Talk about CI pipeline
+* Work on testing plan
+* Prepare and set up unit tests
+
+### Outcome:
+* Finish some parts of the feature for this sprint
+
+## Meeting 8, Feb 15 at 4:00 PM
+
+### Length of Meeting:
+* 3 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Work on frontend UI
+* Work on backend Server
+* Talk about CI pipeline
+* Work on testing plan
+* Work on unit tests
+
+### Outcome:
+* Finish some parts of the feature for this sprint
