@@ -145,7 +145,7 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ## Meeting 8, Feb 14 at 4:00 PM
 
 ### Length of Meeting:
-* 3 hour
+* 6.5 hour
 
 ### Attendance:
 * All group members were present.
@@ -163,7 +163,7 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ## Meeting 8, Feb 15 at 4:00 PM
 
 ### Length of Meeting:
-* 3 hour
+* 6.5 hour
 
 ### Attendance:
 * All group members were present.
@@ -177,3 +177,21 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 
 ### Outcome:
 * Finish some parts of the feature for this sprint
+
+## Meeting 8, Feb 16 at 4:00 PM
+
+### Length of Meeting:
+* 5 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Work on frontend UI
+* work on CI pipeline for frontend
+* Work on testing plan
+* Work on unit tests
+
+### Outcome:
+* Finish some parts of the feature for this sprint
+
