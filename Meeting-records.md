@@ -142,7 +142,7 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ### Outcome:
 * Finish some parts of the feature for this sprint
 
-## Meeting 8, Feb 14 at 4:00 PM
+## Meeting 9, Feb 14 at 4:00 PM
 
 ### Length of Meeting:
 * 6.5 hour
@@ -160,7 +160,7 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ### Outcome:
 * Finish some parts of the feature for this sprint
 
-## Meeting 8, Feb 15 at 4:00 PM
+## Meeting 10, Feb 15 at 4:00 PM
 
 ### Length of Meeting:
 * 6.5 hour
@@ -178,7 +178,7 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ### Outcome:
 * Finish some parts of the feature for this sprint
 
-## Meeting 8, Feb 16 at 4:00 PM
+## Meeting 11, Feb 16 at 4:00 PM
 
 ### Length of Meeting:
 * 5 hour
@@ -194,4 +194,21 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 
 ### Outcome:
 * Finish some parts of the feature for this sprint
+
+## Meeting 12, Feb 17 at 1:00 PM
+
+### Length of Meeting:
+* 10 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Work on frontend UI
+* Work on Unit tests
+* Update README with the information like how to run test
+* Create a release for sprint 2
+
+### Outcome:
+* Complete writing unit tests, complete work on ongoing features, and create a release for the sprint 2
 
