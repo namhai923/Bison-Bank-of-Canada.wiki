@@ -212,3 +212,33 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ### Outcome:
 * Complete writing unit tests, complete work on ongoing features, and create a release for the sprint 2
 
+## Meeting 13, Feb 28 at 4:00 PM
+
+### Length of Meeting:
+* 1 hour
+
+### Attendance:
+* 3 group members were present.
+
+### Agenda:
+* Discuss what we should present at the technical seminar
+
+### Outcome:
+* Decided the content we want to show at the seminar
+
+## Meeting 14, Mar 2 at 4:00 PM
+
+### Length of Meeting:
+* 3 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Work on the technical seminar content and work on the project
+
+### Outcome:
+* Finished the slides for technical seminar
+
+ 
+
