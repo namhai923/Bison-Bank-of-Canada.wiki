@@ -240,5 +240,21 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ### Outcome:
 * Finished the slides for technical seminar
 
+## Meeting 14, Mar 7 at 4:00 PM
+
+### Length of Meeting:
+* 5 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* To improve the Work on the technical seminar 
+* Work on the project
+
+### Outcome:
+* Finished the slides for technical seminar
+* Make progress for project
+
  
 
