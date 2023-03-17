@@ -270,5 +270,19 @@ Brainstorming meeting ideas can be found [here](https://docs.google.com/document
 ### Outcome:
 * Make progress for project
 
+## Meeting 17, Mar 16 at 4:00 PM
+
+### Length of Meeting:
+* 7 hour
+
+### Attendance:
+* All group members were present.
+
+### Agenda:
+* Work on the project together
+
+### Outcome:
+* Make progress for project
+* Worked on merging it to masters
  
 
